@@ -1,5 +1,5 @@
 cc_prebuilt_library_shared {
-    name: "lights.mt6735",
+    name: "lights.mt6737m",
     vendor: true,
     relative_install_path: "hw",
     compile_multilib: "both",
@@ -12,7 +12,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "memtrack.mt6735",
+    name: "memtrack.mt6737m",
     vendor: true,
     relative_install_path: "hw",
     compile_multilib: "both",

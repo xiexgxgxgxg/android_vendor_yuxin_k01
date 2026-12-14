@@ -5,4 +5,4 @@ PRODUCT_COPY_FILES += \
     $(K01_VENDOR_PATH)/etc/firmware/ROMv2_lm_patch_1_0_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ROMv2_lm_patch_1_0_hdr.bin \
     $(K01_VENDOR_PATH)/etc/firmware/ROMv2_lm_patch_1_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ROMv2_lm_patch_1_1_hdr.bin
 
-PRODUCT_PACKAGES += lights.mt6735 memtrack.mt6735
+PRODUCT_PACKAGES += lights.mt6737m memtrack.mt6737m
