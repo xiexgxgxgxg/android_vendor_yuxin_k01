@@ -1,0 +1,25 @@
+cc_prebuilt_library_shared {
+    name: "lights.mt6735",
+    vendor: true,
+    relative_install_path: "hw",
+    compile_multilib: "both",
+    arch: {
+        arm: { srcs: ["proprietary/lib/hw/lights.mt6737m.so"] },
+        arm64: { srcs: ["proprietary/lib64/hw/lights.mt6737m.so"] },
+    },
+    shared_libs: ["liblog", "libc++"],
+    strip: { none: true },
+}
+
+cc_prebuilt_library_shared {
+    name: "memtrack.mt6735",
+    vendor: true,
+    relative_install_path: "hw",
+    compile_multilib: "both",
+    arch: {
+        arm: { srcs: ["proprietary/lib/hw/memtrack.mt6737m.so"] },
+        arm64: { srcs: ["proprietary/lib64/hw/memtrack.mt6737m.so"] },
+    },
+    shared_libs: ["liblog", "libc++"],
+    strip: { none: true },
+}
