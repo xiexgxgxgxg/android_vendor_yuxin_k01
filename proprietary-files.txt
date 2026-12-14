@@ -1,0 +1,27 @@
+# Android 6.0 MRA58K, relative to the root of system.img
+etc/firmware/WIFI_RAM_CODE_6735
+etc/firmware/WMT_SOC.cfg
+etc/firmware/ROMv2_lm_patch_1_0_hdr.bin
+etc/firmware/ROMv2_lm_patch_1_1_hdr.bin
+etc/audio_policy.conf
+etc/audio_device.xml
+lib/hw/lights.mt6737m.so
+lib/hw/memtrack.mt6737m.so
+lib/hw/sensors.mt6737m.so
+lib/hw/gralloc.mt6737m.so
+lib/hw/hwcomposer.mt6737m.so
+lib/hw/audio.primary.mt6737m.so
+lib/hw/camera.mt6737m.so
+lib/egl/libGLES_mali.so
+lib/libgralloc_extra.so
+lib/libion_mtk.so
+lib64/hw/lights.mt6737m.so
+lib64/hw/memtrack.mt6737m.so
+lib64/hw/sensors.mt6737m.so
+lib64/hw/gralloc.mt6737m.so
+lib64/hw/hwcomposer.mt6737m.so
+lib64/hw/audio.primary.mt6737m.so
+lib64/hw/camera.mt6737m.so
+lib64/egl/libGLES_mali.so
+lib64/libgralloc_extra.so
+lib64/libion_mtk.so
