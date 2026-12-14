@@ -1,0 +1,16 @@
+# Stock Android 7.1.2 s630bw_yuxin_k01 proprietary extraction manifest.
+# Keep calibration and NVRAM partitions out of this repository.
+system/lib64/hw/gralloc.mt6737m.so
+system/lib64/hw/hwcomposer.mt6737m.so
+system/lib64/hw/lights.mt6737m.so
+system/lib64/hw/memtrack.mt6737m.so
+system/lib64/hw/power.mt6737m.so
+system/lib64/hw/sensors.mt6737m.so
+system/lib64/egl/libGLES_mali.so
+system/lib/hw/gralloc.mt6737m.so
+system/lib/hw/hwcomposer.mt6737m.so
+system/lib/hw/lights.mt6737m.so
+system/lib/hw/memtrack.mt6737m.so
+system/lib/hw/power.mt6737m.so
+system/lib/hw/sensors.mt6737m.so
+system/lib/egl/libGLES_mali.so
