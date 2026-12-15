@@ -18,3 +18,6 @@ if [[ -f SHA256SUMS ]]; then
     (cd "$tmp" && sha256sum -c -) < SHA256SUMS
 fi
 cp -r "$tmp/proprietary" .
+
+# Isolate Bluetooth from the modem's full legacy NVRAM library.
+python3 fixup-bluetooth.py

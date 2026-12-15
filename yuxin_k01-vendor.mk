@@ -13,3 +13,4 @@ PRODUCT_COPY_FILES += \
     $(K01_VENDOR_PATH)/etc/firmware/dsp_1_lwg_n.bin:system/etc/firmware/dsp_1_lwg_n.bin
 
 PRODUCT_PACKAGES += k01_wmt_loader k01_6620_launcher
+PRODUCT_PACKAGES += k01_libbt_vendor k01_libbluetooth_mtk
