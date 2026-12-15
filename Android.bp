@@ -21,3 +21,23 @@ cc_prebuilt_library_shared {
     shared_libs: ["liblog", "libc++"],
     strip: { none: true },
 }
+
+cc_prebuilt_binary {
+    name: "k01_wmt_loader",
+    stem: "wmt_loader",
+    vendor: true,
+    compile_multilib: "64",
+    srcs: ["proprietary/bin/wmt_loader"],
+    shared_libs: ["libcutils", "libc++"],
+    strip: { none: true },
+}
+
+cc_prebuilt_binary {
+    name: "k01_6620_launcher",
+    stem: "6620_launcher",
+    vendor: true,
+    compile_multilib: "64",
+    srcs: ["proprietary/bin/6620_launcher"],
+    shared_libs: ["libcutils", "libc++"],
+    strip: { none: true },
+}
