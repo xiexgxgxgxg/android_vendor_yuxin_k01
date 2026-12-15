@@ -59,3 +59,7 @@ lib64/librilutils.so
 # Stock connectivity initialization
 bin/wmt_loader
 bin/6620_launcher
+
+# K01 Bluetooth controller and HCI transport
+lib/libbt-vendor.so
+lib/libbluetooth_mtk.so
