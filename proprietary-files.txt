@@ -25,3 +25,29 @@ lib64/hw/camera.mt6737m.so
 lib64/egl/libGLES_mali.so
 lib64/libgralloc_extra.so
 lib64/libion_mtk.so
+
+# MD1 firmware selected by the K01 CCCI driver
+etc/firmware/modem_1_lwg_n.img
+etc/firmware/dsp_1_lwg_n.bin
+
+# Stock modem services, 32-bit CCCI dependencies and 64-bit radio interface
+bin/ccci_mdinit
+bin/ccci_fsd
+bin/gsm0710muxd
+bin/muxreport
+bin/mtkrild
+lib/libccci_util.so
+lib/libnvram.so
+lib/libcustom_nvram.so
+lib/libnvram_platform.so
+lib/libnvram_sec.so
+lib/libmtk_drvb.so
+lib/libaed.so
+lib/libmrdump.so
+lib64/mtk-ril.so
+lib64/librilmtk.so
+lib64/libccci_util.so
+lib64/libmal.so
+lib64/libmdfx.so
+lib64/libaed.so
+lib64/libmrdump.so
