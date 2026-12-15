@@ -51,3 +51,7 @@ lib64/libmal.so
 lib64/libmdfx.so
 lib64/libaed.so
 lib64/libmrdump.so
+
+# Private Android 6 dependencies for modem processes only
+lib/libfs_mgr.so
+lib64/librilutils.so
