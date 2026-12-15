@@ -21,3 +21,22 @@ for name in ("ccci_fsd", "ccci_mdinit", "gsm0710muxd"):
         blob = blob.replace(old + b"\0", new.ljust(len(old) + 1, b"\0"))
     (out / name).write_bytes(blob)
 (out / "k01-ccci").write_text("5\n")
+
+# init transitions to a dedicated SELinux domain. Bionic ignores LD_LIBRARY_PATH
+# on this transition, so each object needs a private, non-transitive RUNPATH.
+import subprocess
+for bits, names in [
+    ("lib", "libccci_util libnvram libcustom_nvram libnvram_platform libnvram_sec libmtk_drvb libaed libmrdump libfs_mgr"),
+    ("lib64", "libaed libccci_util libmal libmdfx libmrdump librilmtk librilutils mtk-ril"),
+]:
+    (out / bits).mkdir(exist_ok=True)
+    for name in names.split():
+        src = Path("proprietary") / bits / (name + ".so")
+        dest = out / bits / src.name
+        blob = src.read_bytes()
+        if hashlib.sha256(blob).hexdigest() != sums[str(src)]:
+            raise ValueError(f"Unexpected input for {name}")
+        dest.write_bytes(blob)
+        subprocess.run(["patchelf", "--set-rpath", f"/vendor/{bits}/k01-radio", dest], check=True)
+for name in ("ccci_fsd", "ccci_mdinit", "gsm0710muxd"):
+    subprocess.run(["patchelf", "--set-rpath", "/vendor/lib/k01-radio", out / name], check=True)

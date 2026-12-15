@@ -9,7 +9,7 @@ LOCAL_VENDOR_MODULE := true
 LOCAL_MULTILIB := $(if $(filter lib64,$(1)),64,32)
 LOCAL_MODULE_PATH := $$(TARGET_OUT_VENDOR)/$(1)/k01-radio
 LOCAL_MODULE_STEM := $(2)
-LOCAL_SRC_FILES := $(if $(filter bin,$(1)),radio,proprietary/$(1))/$(2)
+LOCAL_SRC_FILES := $(if $(filter bin,$(1)),radio,radio/$(1))/$(2)
 LOCAL_CHECK_ELF_FILES := false
 LOCAL_STRIP_MODULE := false
 include $$(BUILD_PREBUILT)
