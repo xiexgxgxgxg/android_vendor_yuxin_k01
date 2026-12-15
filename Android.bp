@@ -28,7 +28,7 @@ cc_prebuilt_binary {
     vendor: true,
     compile_multilib: "64",
     srcs: ["proprietary/bin/wmt_loader"],
-    shared_libs: ["libcutils", "libc++"],
+    shared_libs: ["libcutils", "libc++", "liblog"],
     strip: { none: true },
 }
 
@@ -38,6 +38,6 @@ cc_prebuilt_binary {
     vendor: true,
     compile_multilib: "64",
     srcs: ["proprietary/bin/6620_launcher"],
-    shared_libs: ["libcutils", "libc++"],
+    shared_libs: ["libcutils", "libc++", "liblog"],
     strip: { none: true },
 }
