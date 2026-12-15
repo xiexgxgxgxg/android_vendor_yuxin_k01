@@ -55,3 +55,7 @@ lib64/libmrdump.so
 # Private Android 6 dependencies for modem processes only
 lib/libfs_mgr.so
 lib64/librilutils.so
+
+# Stock connectivity initialization
+bin/wmt_loader
+bin/6620_launcher
