@@ -6,3 +6,8 @@ PRODUCT_COPY_FILES += \
     $(K01_VENDOR_PATH)/etc/firmware/ROMv2_lm_patch_1_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ROMv2_lm_patch_1_1_hdr.bin
 
 PRODUCT_PACKAGES += lights.mt6737m memtrack.mt6737m
+
+# The K01 MD1 loader searches /etc/firmware for the 1_lwg_n pair.
+PRODUCT_COPY_FILES += \
+    $(K01_VENDOR_PATH)/etc/firmware/modem_1_lwg_n.img:system/etc/firmware/modem_1_lwg_n.img \
+    $(K01_VENDOR_PATH)/etc/firmware/dsp_1_lwg_n.bin:system/etc/firmware/dsp_1_lwg_n.bin
