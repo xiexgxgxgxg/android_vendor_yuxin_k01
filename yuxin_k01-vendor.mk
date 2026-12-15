@@ -14,3 +14,9 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += k01_wmt_loader k01_6620_launcher
 PRODUCT_PACKAGES += k01_libbt_vendor k01_libbluetooth_mtk
+
+PRODUCT_COPY_FILES += vendor/yuxin/k01/radio/k01-ccci:$(TARGET_COPY_OUT_VENDOR)/etc/k01-ccci
+PRODUCT_PACKAGES += \
+    $(addprefix k01_radio_bin_,ccci_fsd ccci_mdinit gsm0710muxd) \
+    $(addprefix k01_radio_lib_,libccci_util libnvram libcustom_nvram libnvram_platform libnvram_sec libmtk_drvb libaed libmrdump libfs_mgr) \
+    $(addprefix k01_radio_lib64_,libaed libccci_util libmal libmdfx libmrdump librilmtk librilutils mtk-ril)
