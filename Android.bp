@@ -44,6 +44,8 @@ cc_prebuilt_binary {
 
 cc_prebuilt_library_shared {
     name: "k01_libbluetooth_mtk",
+    // Android 6 imports three LIBC_PRIVATE aliases still exported by 32-bit Bionic.
+    allow_undefined_symbols: true,
     stem: "libbluetooth_mtk",
     vendor: true,
     compile_multilib: "32",
@@ -54,6 +56,8 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "k01_libbt_vendor",
+    // Android 6 imports three LIBC_PRIVATE aliases still exported by 32-bit Bionic.
+    allow_undefined_symbols: true,
     stem: "libbt-vendor",
     vendor: true,
     compile_multilib: "32",
