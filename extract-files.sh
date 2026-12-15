@@ -21,3 +21,4 @@ cp -r "$tmp/proprietary" .
 
 # Isolate Bluetooth from the modem's full legacy NVRAM library.
 python3 fixup-bluetooth.py
+python3 fixup-radio.py
